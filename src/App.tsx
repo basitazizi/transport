@@ -56,6 +56,7 @@ function App() {
         <Services />
         <Safety />
         <WhyBook />
+        <Footer />
       </div>
     </main>
   );
@@ -86,34 +87,34 @@ function Header() {
 
 function Hero() {
   return (
-    <section className="relative overflow-hidden px-5 pb-4 pt-6 sm:grid sm:min-h-[430px] sm:grid-cols-[0.78fr_1.22fr] sm:items-center sm:gap-6 sm:px-6 sm:pb-8 sm:pt-10 lg:px-8">
+    <section className="relative overflow-hidden px-4 pb-10 pt-4 sm:grid sm:min-h-[430px] sm:grid-cols-[0.78fr_1.22fr] sm:items-center sm:gap-6 sm:px-6 sm:pb-8 sm:pt-10 lg:px-8">
       <HeroBackdrop />
-      <div className="relative z-10 max-w-[240px] sm:max-w-[430px]">
-        <h1 className="text-3xl font-extrabold leading-[0.95] tracking-normal min-[380px]:text-4xl sm:text-5xl sm:leading-[0.95] md:text-6xl">
+      <div className="relative z-10 max-w-[225px] sm:max-w-[430px]">
+        <h1 className="text-[32px] font-extrabold leading-[0.94] tracking-normal min-[390px]:text-[34px] sm:text-5xl sm:leading-[0.95] md:text-6xl">
           <span className="block whitespace-nowrap">Reliable Rides.</span>
           <span className="hidden whitespace-nowrap min-[420px]:block">Every Mile,</span>
           <span className="block whitespace-nowrap">Every Time.</span>
         </h1>
-        <p className="mt-4 max-w-[220px] text-sm font-semibold leading-[1.45] text-neutral-700 sm:mt-5 sm:max-w-xs sm:text-base">
+        <p className="mt-3 max-w-[210px] text-[13px] font-semibold leading-[1.35] text-neutral-700 sm:mt-5 sm:max-w-xs sm:text-base">
           On-time transportation you can trust.
         </p>
-        <button className="mb-6 mt-4 rounded bg-black px-5 py-2.5 text-sm font-extrabold text-white shadow-sm sm:mb-0 sm:mt-6 sm:px-6 sm:py-3">
+        <button className="mt-3 rounded bg-black px-4 py-2.5 text-[13px] font-extrabold text-white shadow-sm sm:mb-0 sm:mt-6 sm:px-6 sm:py-3 sm:text-sm">
           Book a Ride
         </button>
       </div>
-      <div className="relative mt-[-2px] flex h-[230px] justify-end sm:mt-0 sm:h-[390px]">
-        <div className="absolute bottom-4 right-[-30px] h-[178px] w-[300px] rounded-[50%] bg-neutral-100/75 shadow-[0_0_42px_rgba(0,0,0,0.05)] sm:bottom-6 sm:right-[-48px] sm:h-[315px] sm:w-[540px]" />
-        <div className="absolute bottom-3 right-[-38px] h-[188px] w-[315px] rounded-[50%] border-[6px] border-white/80 sm:bottom-4 sm:right-[-56px] sm:h-[330px] sm:w-[560px]" />
-        <CitySkyline className="absolute bottom-12 right-[-26px] z-0 h-[112px] w-[308px] text-neutral-950 opacity-[0.08] sm:bottom-16 sm:right-6 sm:h-[178px] sm:w-[500px]" />
+      <div className="relative mt-1 flex h-[156px] justify-end sm:mt-0 sm:h-[390px]">
+        <div className="absolute bottom-2 right-[-20px] h-[124px] w-[230px] rounded-[50%] bg-neutral-100/70 shadow-[0_0_32px_rgba(0,0,0,0.045)] sm:bottom-6 sm:right-[-48px] sm:h-[315px] sm:w-[540px]" />
+        <div className="absolute bottom-1 right-[-26px] h-[132px] w-[244px] rounded-[50%] border-4 border-white/75 sm:bottom-4 sm:right-[-56px] sm:h-[330px] sm:w-[560px] sm:border-[6px]" />
+        <CitySkyline className="absolute bottom-7 right-[-20px] z-0 h-[78px] w-[222px] text-neutral-950 opacity-[0.065] sm:bottom-16 sm:right-6 sm:h-[178px] sm:w-[500px]" />
         <TravelPath />
-        <Pin className="absolute right-5 top-5 z-20 sm:right-14 sm:top-7" />
-        <Pin className="absolute left-1 top-[46px] z-20 sm:left-8 sm:top-[132px]" />
-        <PinRing className="absolute right-4 top-[45px] z-10 sm:right-14 sm:top-[66px]" />
-        <PinRing className="absolute left-0 top-[84px] z-10 sm:left-8 sm:top-[180px]" />
+        <Pin className="absolute right-6 top-4 z-20 scale-75 sm:right-14 sm:top-7 sm:scale-100" />
+        <Pin className="absolute left-5 top-[34px] z-20 scale-75 sm:left-8 sm:top-[132px] sm:scale-100" />
+        <PinRing className="absolute right-5 top-[38px] z-10 scale-75 sm:right-14 sm:top-[66px] sm:scale-100" />
+        <PinRing className="absolute left-4 top-[64px] z-10 scale-75 sm:left-8 sm:top-[180px] sm:scale-100" />
         <img
           src="/images/van.png"
           alt="Transportation van"
-          className="relative z-10 h-full w-[104%] max-w-[480px] object-contain object-bottom drop-shadow-[0_20px_24px_rgba(0,0,0,0.18)] sm:w-[108%] sm:max-w-none"
+          className="relative z-10 h-full w-[82%] max-w-[315px] object-contain object-bottom drop-shadow-[0_14px_18px_rgba(0,0,0,0.14)] sm:w-[108%] sm:max-w-none sm:drop-shadow-[0_20px_24px_rgba(0,0,0,0.18)]"
           loading="eager"
         />
       </div>
@@ -162,32 +163,32 @@ function BookingForm() {
   }
 
   return (
-    <section className="relative z-10 px-5 sm:px-6 lg:px-8">
+    <section className="relative z-10 -mt-8 px-4 sm:mt-0 sm:px-6 lg:px-8">
       <form
         onSubmit={submit}
-        className="relative overflow-hidden rounded-2xl bg-[radial-gradient(circle_at_78%_22%,rgba(255,255,255,0.08),transparent_28%),linear-gradient(135deg,#050505_0%,#111_55%,#050505_100%)] p-4 text-white shadow-soft sm:p-6"
+        className="relative overflow-hidden rounded-2xl bg-[radial-gradient(circle_at_78%_22%,rgba(255,255,255,0.08),transparent_28%),linear-gradient(135deg,#050505_0%,#111_55%,#050505_100%)] p-3.5 text-white shadow-soft sm:p-6"
       >
         <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[34%] opacity-80 sm:block">
           <BookingMap />
         </div>
         <div className="relative z-10 sm:grid sm:grid-cols-[1fr_0.38fr] sm:gap-8">
           <div>
-            <div className="mb-4">
-              <h2 className="text-[24px] font-extrabold leading-none tracking-normal sm:text-3xl">
+            <div className="mb-3 sm:mb-4">
+              <h2 className="text-[22px] font-extrabold leading-none tracking-normal sm:text-3xl">
                 Book Your Trip
               </h2>
-              <div className="ml-[148px] mt-2 h-0.5 w-8 bg-white/80 sm:ml-[184px]" />
+              <div className="ml-[136px] mt-1.5 h-0.5 w-7 bg-white/80 sm:ml-[184px] sm:mt-2 sm:w-8" />
             </div>
-            <div className="space-y-3">
+            <div className="space-y-2.5 sm:space-y-3">
               <BookingField field={fields[0]} value={form.pickup} error={errors.pickup} onChange={update} />
               <BookingField field={fields[1]} value={form.dropoff} error={errors.dropoff} onChange={update} />
-              <div className="grid grid-cols-2 gap-3">
+              <div className="grid min-w-0 grid-cols-2 gap-2.5 sm:gap-3">
                 <BookingField field={fields[2]} value={form.date} error={errors.date} onChange={update} />
                 <BookingField field={fields[3]} value={form.time} error={errors.time} onChange={update} />
               </div>
               <BookingField field={fields[4]} value={form.passengers} error={errors.passengers} onChange={update} />
             </div>
-            <button className="mt-5 flex h-11 w-full items-center justify-center gap-4 rounded-md bg-white text-sm font-extrabold text-black sm:h-12">
+            <button className="mt-3.5 flex h-10 w-full items-center justify-center gap-3 rounded-md bg-white text-[13px] font-extrabold text-black sm:mt-5 sm:h-12 sm:gap-4 sm:text-sm">
               Continue
               <ArrowIcon />
             </button>
@@ -213,7 +214,7 @@ function BookingField({
   const Icon = field.icon;
   return (
     <label className="block min-w-0">
-      <span className="mb-1.5 flex items-center gap-2 text-[11px] font-bold leading-none text-white/90 sm:text-xs">
+      <span className="mb-1 flex items-center gap-1.5 text-[10px] font-bold leading-none text-white/90 sm:mb-1.5 sm:gap-2 sm:text-xs">
         <Icon />
         {field.label}
       </span>
@@ -222,7 +223,7 @@ function BookingField({
         onChange={(event) => onChange(field.name, event.target.value)}
         type={field.type}
         aria-invalid={error || undefined}
-        className="h-11 w-full min-w-0 rounded-lg border border-white/10 bg-white/[0.065] px-4 text-[13px] font-semibold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] outline-none ring-white/20 placeholder:text-neutral-500 focus:ring-2 sm:text-sm"
+        className="h-9 w-full min-w-0 rounded-md border border-white/10 bg-white/[0.065] px-3 text-[12px] font-semibold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] outline-none ring-white/20 placeholder:text-neutral-500 focus:ring-2 sm:h-11 sm:rounded-lg sm:px-4 sm:text-sm"
       />
     </label>
   );
@@ -365,11 +366,118 @@ function WhyBook() {
   );
 }
 
+function Footer() {
+  const steps = [
+    ["1", "Submit", "Request"],
+    ["2", "We Review", "Details"],
+    ["3", "We Call to", "Confirm"],
+    ["4", "We Provide", "Service"],
+  ];
+
+  return (
+    <footer className="px-5 pb-6 sm:px-6 lg:px-8">
+      <section className="rounded-t-xl bg-white pt-5 text-center">
+        <h2 className="text-base font-black sm:text-2xl">How It Works</h2>
+        <div className="mt-4 grid grid-cols-4 items-start gap-2">
+          {steps.map(([number, lineOne, lineTwo], index) => (
+            <div key={number} className="relative">
+              {index < steps.length - 1 ? (
+                <div className="absolute left-[64%] top-5 h-px w-[72%] border-t border-dashed border-neutral-300" />
+              ) : null}
+              <div className="relative z-10 mx-auto grid h-10 w-10 place-items-center rounded-full border border-neutral-300 bg-white text-base font-black shadow-sm sm:h-12 sm:w-12">
+                {number}
+              </div>
+              <p className="mt-2 text-[9px] font-black leading-tight sm:text-xs">{lineOne}</p>
+              <p className="text-[9px] font-black leading-tight sm:text-xs">{lineTwo}</p>
+            </div>
+          ))}
+        </div>
+
+        <div className="mx-auto mt-5 max-w-xl px-3 pb-5">
+          <div className="text-left text-4xl font-black leading-none text-neutral-300">“</div>
+          <h3 className="-mt-3 text-lg font-black sm:text-2xl">What Our Customers Say</h3>
+          <p className="mx-auto mt-2 max-w-sm text-xs font-semibold leading-relaxed text-neutral-600 sm:text-sm">
+            Excellent service! They were on time, professional and made my trip stress-free.
+          </p>
+          <p className="mt-2 text-xs font-bold text-neutral-600">— Sarah M.</p>
+          <div className="mt-3 flex justify-center gap-1.5">
+            <span className="h-1.5 w-1.5 rounded-full bg-black" />
+            <span className="h-1.5 w-1.5 rounded-full bg-neutral-300" />
+            <span className="h-1.5 w-1.5 rounded-full bg-neutral-300" />
+          </div>
+        </div>
+      </section>
+
+      <section className="grid gap-4 border-y border-neutral-200 bg-neutral-50 p-4 sm:grid-cols-[1fr_auto] sm:items-center">
+        <div>
+          <h2 className="text-base font-black sm:text-xl">Need a Custom Service?</h2>
+          <p className="mt-1 max-w-sm text-xs font-semibold leading-relaxed text-neutral-600 sm:text-sm">
+            Contact us today and we’ll create a solution for you.
+          </p>
+        </div>
+        <button className="h-11 rounded-md bg-black px-6 text-sm font-extrabold text-white sm:h-12">
+          Contact Us
+        </button>
+      </section>
+
+      <section className="rounded-b-xl bg-neutral-950 p-4 text-white sm:p-6">
+        <div className="grid gap-5 sm:grid-cols-[1.2fr_0.8fr]">
+          <div className="space-y-3 text-xs font-semibold text-neutral-300">
+            <FooterContact icon={PhoneIcon} text="(123) 456-7890" />
+            <FooterContact icon={MailIcon} text="info@saferoutetransport.com" />
+            <FooterContact icon={LocationIcon} text="123 Safe Route St, Los Angeles, CA 90001" />
+            <FooterContact icon={ClockIcon} text="Mon - Sat: 7:00 AM - 8:00 PM" />
+            <FooterContact icon={CalendarIcon} text="Sunday: Closed" />
+          </div>
+
+          <div>
+            <h3 className="text-sm font-black">Quick Links</h3>
+            <nav className="mt-3 grid gap-2 text-xs font-semibold text-neutral-300">
+              <a href="#about">About Us</a>
+              <a href="#services">Our Services</a>
+              <a href="#safety">Safety</a>
+              <a href="#contact">Contact Us</a>
+            </nav>
+          </div>
+        </div>
+
+        <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-4">
+          <p className="text-[10px] font-semibold text-neutral-400">
+            © 2026 Safe Route Transportation. All rights reserved.
+          </p>
+          <div className="flex gap-3 text-white">
+            <SocialIcon label="Facebook"><path d="M14 8h3V4h-3c-3 0-5 2-5 5v3H6v4h3v6h4v-6h3l1-4h-4V9c0-.6.4-1 1-1Z" /></SocialIcon>
+            <SocialIcon label="Instagram"><rect x="4" y="4" width="16" height="16" rx="5" /><circle cx="12" cy="12" r="3.5" /><path d="M17 7h.01" /></SocialIcon>
+            <SocialIcon label="WhatsApp"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5Z" /><path d="M9 8.8c.2 3 2.2 5 5.2 5.7l1.3-1.3" /></SocialIcon>
+          </div>
+        </div>
+      </section>
+    </footer>
+  );
+}
+
+function FooterContact({ icon: Icon, text }: { icon: ComponentType; text: string }) {
+  return (
+    <div className="flex items-start gap-2">
+      <span className="mt-0.5 text-white"><Icon /></span>
+      <span>{text}</span>
+    </div>
+  );
+}
+
+function SocialIcon({ children, label }: { children: ReactNode; label: string }) {
+  return (
+    <a href="#social" aria-label={label} className="grid h-7 w-7 place-items-center rounded-full border border-white/20 text-white">
+      <IconSvg className="h-4 w-4">{children}</IconSvg>
+    </a>
+  );
+}
+
 function HeroBackdrop() {
   return (
     <div className="pointer-events-none absolute inset-0 overflow-hidden bg-[linear-gradient(180deg,#fff_0%,#fbfbfb_100%)]" aria-hidden="true">
-      <div className="absolute left-[-36px] top-0 h-56 w-36 bg-[radial-gradient(circle,rgba(0,0,0,0.09)_1.3px,transparent_1.5px)] [background-size:12px_12px] opacity-25 sm:left-0 sm:h-72 sm:w-52" />
-      <div className="absolute bottom-0 right-[-20px] h-32 w-40 bg-[radial-gradient(circle,rgba(0,0,0,0.08)_1.1px,transparent_1.3px)] [background-size:10px_10px] opacity-20 sm:h-44 sm:w-56" />
+      <div className="absolute left-[-42px] top-0 h-44 w-28 bg-[radial-gradient(circle,rgba(0,0,0,0.08)_1.1px,transparent_1.3px)] [background-size:12px_12px] opacity-18 sm:left-0 sm:h-72 sm:w-52 sm:opacity-25" />
+      <div className="absolute bottom-0 right-[-20px] h-24 w-32 bg-[radial-gradient(circle,rgba(0,0,0,0.07)_1px,transparent_1.2px)] [background-size:10px_10px] opacity-12 sm:h-44 sm:w-56 sm:opacity-20" />
       <svg viewBox="0 0 1000 520" preserveAspectRatio="none" className="absolute inset-0 h-full w-full">
         <defs>
           <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
@@ -444,6 +552,12 @@ function LocationIcon() {
 }
 function CalendarIcon() {
   return <IconSvg><path d="M8 2v4M16 2v4M3 10h18M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z" /></IconSvg>;
+}
+function PhoneIcon() {
+  return <IconSvg><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2.1Z" /></IconSvg>;
+}
+function MailIcon() {
+  return <IconSvg><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" /><path d="m22 6-10 7L2 6" /></IconSvg>;
 }
 function ClockIcon() {
   return <IconSvg><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></IconSvg>;
