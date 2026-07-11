@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.local
+homepage-*.png
+.DS_Store
